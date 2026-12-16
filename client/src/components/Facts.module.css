@@ -1,0 +1,26 @@
+.facts {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  font-size: var(--mantine-font-size-sm);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 16px;
+
+  @media (max-width: 30em) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+
+.term {
+  color: var(--app-muted);
+}
+
+.value {
+  margin: 0;
+  font-weight: 600;
+}

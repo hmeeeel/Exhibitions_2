@@ -1,0 +1,22 @@
+{
+  "name": "exhibitions",
+  "private": true,
+  "description": "Веб-приложение для организации выставок",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter server --filter client dev",
+    "db:up": "docker compose up -d db",
+    "db:down": "docker compose down",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check --write .",
+    "ci": "biome ci .",
+    "test": "pnpm --recursive --if-present test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10"
+  }
+}

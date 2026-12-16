@@ -1,0 +1,37 @@
+.ongoing {
+  background: var(--app-success-soft);
+  color: var(--app-success);
+}
+
+.upcoming {
+  background: var(--app-accent-soft);
+  color: var(--mantine-primary-color-filled);
+}
+
+.finished,
+.category {
+  background: var(--app-panel);
+  color: var(--mantine-color-text);
+}
+
+.pending {
+  background: var(--app-warning-soft);
+  color: var(--app-warning);
+}
+
+.approved {
+  background: var(--app-success-soft);
+  color: var(--app-success);
+}
+
+.rejected {
+  background: var(--app-danger-soft);
+  color: var(--app-danger);
+}
+
+.reason {
+  padding: 6px 10px;
+  border-radius: var(--mantine-radius-sm);
+  background: var(--app-danger-soft);
+  color: var(--app-danger);
+}

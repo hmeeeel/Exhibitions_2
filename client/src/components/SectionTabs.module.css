@@ -1,0 +1,31 @@
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: var(--mantine-spacing-lg);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--app-line);
+}
+
+.tab {
+  display: flex;
+  flex: none;
+  align-items: center;
+  margin-bottom: -1px;
+  padding: 10px 12px;
+  border-bottom: 2px solid transparent;
+  color: var(--mantine-color-text);
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 500;
+  text-decoration: none;
+
+  &:hover {
+    background: var(--app-panel);
+  }
+
+  &[aria-current="page"] {
+    border-bottom-color: var(--mantine-primary-color-filled);
+    font-weight: 700;
+  }
+}

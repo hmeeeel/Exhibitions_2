@@ -1,0 +1,24 @@
+.wide {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: var(--mantine-spacing-md);
+  align-items: start;
+}
+
+.stickyMap {
+  position: sticky;
+  top: calc(64px + var(--mantine-spacing-md));
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.wide > * {
+  min-width: 0;
+}

@@ -1,0 +1,58 @@
+.card {
+  position: relative;
+  display: flex;
+  gap: var(--mantine-spacing-sm);
+  padding: var(--mantine-spacing-xs);
+
+  &:hover,
+  &[data-active] {
+    border-color: var(--mantine-primary-color-filled);
+    box-shadow: 0 0 0 1px var(--mantine-primary-color-filled);
+  }
+}
+
+.cover {
+  flex: none;
+  width: 116px;
+
+  @media (max-width: 360px) {
+    width: 88px;
+  }
+}
+
+.body {
+  min-width: 0;
+  padding-block: 2px;
+}
+
+.link {
+  color: inherit;
+  text-decoration: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:focus-visible::after {
+    outline: 2px solid var(--mantine-primary-color-filled);
+    outline-offset: 2px;
+  }
+}
+.action {
+  position: relative;
+  z-index: 1;
+}
+
+.tile {
+  &:hover {
+    border-color: var(--mantine-primary-color-filled);
+    box-shadow: 0 0 0 1px var(--mantine-primary-color-filled);
+  }
+}
